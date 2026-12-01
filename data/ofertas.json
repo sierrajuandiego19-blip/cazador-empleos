@@ -58,7 +58,7 @@
       "banderas": [],
       "resumen": "Lo que esperamos de ti: Formación: Titulado/a en Ingeniería Comercial, Ingeniería Civil Industrial, Ingeniería en Información y Control de Gestión (IICG) o carrera afín. Experiencia: Entre 2 y 5 años en CX Analytics, Growth, Marketing Analytics, Business Intelligence, CRM o Eficiencia Operacional. Herramientas técnicas",
       "detectada": "2026-11-27T23:54:51Z",
-      "ultima_vez_vista": "2026-11-30T20:52:17Z"
+      "ultima_vez_vista": "2026-12-01T14:36:31Z"
     },
     "a0027dab9d23bd9a": {
       "id": "a0027dab9d23bd9a",
@@ -78,7 +78,7 @@
       "banderas": [],
       "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
       "detectada": "2026-11-28T16:39:07Z",
-      "ultima_vez_vista": "2026-11-30T20:52:17Z"
+      "ultima_vez_vista": "2026-12-01T14:36:31Z"
     },
     "13f7dfaf002bf84f": {
       "id": "13f7dfaf002bf84f",
@@ -98,7 +98,7 @@
       "banderas": [],
       "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
       "detectada": "2026-11-28T16:39:07Z",
-      "ultima_vez_vista": "2026-11-30T20:52:17Z"
+      "ultima_vez_vista": "2026-12-01T14:36:31Z"
     },
     "e1de32670493b951": {
       "id": "e1de32670493b951",
@@ -118,8 +118,28 @@
       "banderas": [],
       "resumen": "We are looking for a product-minded Applied Data Scientist or Machine Learning Engineer to help build, ship, and scale ML-powered products that directly improve how our customers make decisions, operate their businesses, and serve their own users.This is not a research-only role, nor is it a service-oriented internal a",
       "detectada": "2026-11-29T12:58:16Z",
-      "ultima_vez_vista": "2026-11-30T20:52:17Z"
+      "ultima_vez_vista": "2026-12-01T14:36:31Z"
+    },
+    "8df476df28c00521": {
+      "id": "8df476df28c00521",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Analyst, Network Analytics",
+      "empresa": "Quest Analytics",
+      "url": "https://jobicy.com/jobs/165157-data-analyst-network-analytics",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-01T08:29:11+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Your Quest: Help make a big difference in healthcare access At Quest Analytics our team members can fulfill their quest to work in an innovative, collaborative, challenging and flexible environment supportive of personal growth every day. The team is driven to make healthcare more accessible for all Americans. We are s",
+      "detectada": "2026-12-01T14:36:31Z",
+      "ultima_vez_vista": "2026-12-01T14:36:31Z"
     }
   },
-  "actualizado": "2026-11-30T20:52:17Z"
+  "actualizado": "2026-12-01T14:36:31Z"
 }

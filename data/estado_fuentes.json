@@ -1,21 +1,21 @@
 {
   "getonbrd": {
-    "ultima_consulta": "2026-11-30T20:52:15Z",
-    "obtenidas": 39,
+    "ultima_consulta": "2026-12-01T14:36:29Z",
+    "obtenidas": 38,
     "error": null
   },
   "remotive": {
-    "ultima_consulta": "2026-11-30T20:52:15Z",
-    "obtenidas": 15,
+    "ultima_consulta": "2026-12-01T14:36:29Z",
+    "obtenidas": 16,
     "error": null
   },
   "remoteok": {
-    "ultima_consulta": "2026-11-30T20:52:15Z",
+    "ultima_consulta": "2026-12-01T14:36:29Z",
     "obtenidas": 100,
     "error": null
   },
   "jobicy": {
-    "ultima_consulta": "2026-11-30T20:52:15Z",
+    "ultima_consulta": "2026-12-01T14:36:29Z",
     "obtenidas": 50,
     "error": null
   }
