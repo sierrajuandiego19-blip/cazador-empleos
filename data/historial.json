@@ -2729,6 +2729,48 @@
       "detectada": "2026-11-22T15:57:46Z",
       "ultima_vez_vista": "2026-11-27T00:18:58Z",
       "archivada": "2026-11-30T06:33:17Z"
+    },
+    {
+      "id": "fd228401ffb2ef64",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Machine Learning Engineer, Ranking & Retrieval",
+      "empresa": "ClickUp",
+      "url": "https://jobicy.com/jobs/156887-machine-learning-engineer-ranking-retrieval",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-11-25T03:20:42+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring proc",
+      "detectada": "2026-11-25T13:55:49Z",
+      "ultima_vez_vista": "2026-11-29T01:03:03Z",
+      "archivada": "2026-12-02T13:35:32Z"
+    },
+    {
+      "id": "ce4eb8b2f9cee178",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Analyst, Clinical Data Effectiveness",
+      "empresa": "Clover Health",
+      "url": "https://jobicy.com/jobs/150923-data-analyst-clinical-data-effectiveness",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-11-25T03:15:56+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Counterpart Health is an AI‑powered physician enablement platform that delivers clinical insights to providers at the point of care. Our flagship product, Counterpart Assistant, is embedded into clinicians’ workflows and integrates with EHR systems, helping care teams drive value-based outcomes, close care gaps, and pr",
+      "detectada": "2026-11-25T13:55:49Z",
+      "ultima_vez_vista": "2026-11-29T01:03:03Z",
+      "archivada": "2026-12-02T13:35:32Z"
     }
   ]
 }

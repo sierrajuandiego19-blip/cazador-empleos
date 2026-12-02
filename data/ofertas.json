@@ -1,45 +1,5 @@
 {
   "ofertas": {
-    "fd228401ffb2ef64": {
-      "id": "fd228401ffb2ef64",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Machine Learning Engineer, Ranking & Retrieval",
-      "empresa": "ClickUp",
-      "url": "https://jobicy.com/jobs/156887-machine-learning-engineer-ranking-retrieval",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-11-25T03:20:42+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring proc",
-      "detectada": "2026-11-25T13:55:49Z",
-      "ultima_vez_vista": "2026-11-29T01:03:03Z"
-    },
-    "ce4eb8b2f9cee178": {
-      "id": "ce4eb8b2f9cee178",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Data Analyst, Clinical Data Effectiveness",
-      "empresa": "Clover Health",
-      "url": "https://jobicy.com/jobs/150923-data-analyst-clinical-data-effectiveness",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-11-25T03:15:56+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "Counterpart Health is an AI‑powered physician enablement platform that delivers clinical insights to providers at the point of care. Our flagship product, Counterpart Assistant, is embedded into clinicians’ workflows and integrates with EHR systems, helping care teams drive value-based outcomes, close care gaps, and pr",
-      "detectada": "2026-11-25T13:55:49Z",
-      "ultima_vez_vista": "2026-11-29T01:03:03Z"
-    },
     "d919542619a85381": {
       "id": "d919542619a85381",
       "fuente": "getonbrd",
@@ -58,7 +18,7 @@
       "banderas": [],
       "resumen": "Lo que esperamos de ti: Formación: Titulado/a en Ingeniería Comercial, Ingeniería Civil Industrial, Ingeniería en Información y Control de Gestión (IICG) o carrera afín. Experiencia: Entre 2 y 5 años en CX Analytics, Growth, Marketing Analytics, Business Intelligence, CRM o Eficiencia Operacional. Herramientas técnicas",
       "detectada": "2026-11-27T23:54:51Z",
-      "ultima_vez_vista": "2026-12-01T14:36:31Z"
+      "ultima_vez_vista": "2026-12-02T13:35:32Z"
     },
     "a0027dab9d23bd9a": {
       "id": "a0027dab9d23bd9a",
@@ -138,8 +98,8 @@
       "banderas": [],
       "resumen": "Your Quest: Help make a big difference in healthcare access At Quest Analytics our team members can fulfill their quest to work in an innovative, collaborative, challenging and flexible environment supportive of personal growth every day. The team is driven to make healthcare more accessible for all Americans. We are s",
       "detectada": "2026-12-01T14:36:31Z",
-      "ultima_vez_vista": "2026-12-01T14:36:31Z"
+      "ultima_vez_vista": "2026-12-02T13:35:32Z"
     }
   },
-  "actualizado": "2026-12-01T14:36:31Z"
+  "actualizado": "2026-12-02T13:35:32Z"
 }
