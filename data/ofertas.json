@@ -18,7 +18,7 @@
       "banderas": [],
       "resumen": "Lo que esperamos de ti: Formación: Titulado/a en Ingeniería Comercial, Ingeniería Civil Industrial, Ingeniería en Información y Control de Gestión (IICG) o carrera afín. Experiencia: Entre 2 y 5 años en CX Analytics, Growth, Marketing Analytics, Business Intelligence, CRM o Eficiencia Operacional. Herramientas técnicas",
       "detectada": "2026-11-27T23:54:51Z",
-      "ultima_vez_vista": "2026-12-02T13:35:32Z"
+      "ultima_vez_vista": "2026-12-03T17:53:10Z"
     },
     "a0027dab9d23bd9a": {
       "id": "a0027dab9d23bd9a",
@@ -98,8 +98,68 @@
       "banderas": [],
       "resumen": "Your Quest: Help make a big difference in healthcare access At Quest Analytics our team members can fulfill their quest to work in an innovative, collaborative, challenging and flexible environment supportive of personal growth every day. The team is driven to make healthcare more accessible for all Americans. We are s",
       "detectada": "2026-12-01T14:36:31Z",
-      "ultima_vez_vista": "2026-12-02T13:35:32Z"
+      "ultima_vez_vista": "2026-12-03T17:53:10Z"
+    },
+    "0edb4e180734091f": {
+      "id": "0edb4e180734091f",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Analyst (12 months contract)",
+      "empresa": "Binance",
+      "url": "https://jobicy.com/jobs/158437-data-analyst-12-months-contract",
+      "ubicacion": "Hong Kong,  Malaysia,  Singapore",
+      "salario": null,
+      "fecha_publicada": "2026-12-03T03:45:16+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Hong Kong,  Malaysia,  Singapore»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
+      "detectada": "2026-12-03T17:53:10Z",
+      "ultima_vez_vista": "2026-12-03T17:53:10Z"
+    },
+    "728cb6cb600d29dc": {
+      "id": "728cb6cb600d29dc",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "AI Data Scientist",
+      "empresa": "Airtm",
+      "url": "https://jobicy.com/jobs/154413-ai-data-scientist",
+      "ubicacion": "LATAM",
+      "salario": null,
+      "fecha_publicada": "2026-12-03T03:40:55+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": null,
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar econo",
+      "detectada": "2026-12-03T17:53:10Z",
+      "ultima_vez_vista": "2026-12-03T17:53:10Z"
+    },
+    "e19e61cdc65a61fc": {
+      "id": "e19e61cdc65a61fc",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Customer Data Analyst",
+      "empresa": "Fieldguide",
+      "url": "https://jobicy.com/jobs/165514-customer-data-analyst",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-02T15:21:33+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": true,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "About Us Fieldguide is establishing a new state of trust for global commerce and capital markets through automating and streamlining the work of assurance and audit practitioners specifically within cybersecurity, privacy, and financial audit. Put simply, we build software for the people who enable trust between busine",
+      "detectada": "2026-12-03T17:53:10Z",
+      "ultima_vez_vista": "2026-12-03T17:53:10Z"
     }
   },
-  "actualizado": "2026-12-02T13:35:32Z"
+  "actualizado": "2026-12-03T17:53:10Z"
 }
