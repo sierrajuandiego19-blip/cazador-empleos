@@ -20,66 +20,6 @@
       "detectada": "2026-11-27T23:54:51Z",
       "ultima_vez_vista": "2026-12-04T10:06:34Z"
     },
-    "a0027dab9d23bd9a": {
-      "id": "a0027dab9d23bd9a",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Data Engineer, AI & Analytics (Remote - Contractor)",
-      "empresa": "Masabi",
-      "url": "https://jobicy.com/jobs/164664-data-engineer-ai-analytics-remote-contractor",
-      "ubicacion": "Poland",
-      "salario": null,
-      "fecha_publicada": "2026-11-28T13:13:11+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": true,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Poland»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
-      "detectada": "2026-11-28T16:39:07Z",
-      "ultima_vez_vista": "2026-12-01T14:36:31Z"
-    },
-    "13f7dfaf002bf84f": {
-      "id": "13f7dfaf002bf84f",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Data Engineer, AI & Analytics (FTC)",
-      "empresa": "Masabi",
-      "url": "https://jobicy.com/jobs/164661-data-engineer-ai-analytics-ftc",
-      "ubicacion": "UK",
-      "salario": null,
-      "fecha_publicada": "2026-11-28T13:12:50+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": true,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «UK»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
-      "detectada": "2026-11-28T16:39:07Z",
-      "ultima_vez_vista": "2026-12-01T14:36:31Z"
-    },
-    "e1de32670493b951": {
-      "id": "e1de32670493b951",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Applied Data Scientist / Machine Learning Engineer (Decision Intelligence)",
-      "empresa": "WorkWave",
-      "url": "https://jobicy.com/jobs/147495-applied-data-scientist-machine-learning-engineer-decision-intelligence",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-11-29T03:01:20+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": true,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "We are looking for a product-minded Applied Data Scientist or Machine Learning Engineer to help build, ship, and scale ML-powered products that directly improve how our customers make decisions, operate their businesses, and serve their own users.This is not a research-only role, nor is it a service-oriented internal a",
-      "detectada": "2026-11-29T12:58:16Z",
-      "ultima_vez_vista": "2026-12-01T14:36:31Z"
-    },
     "8df476df28c00521": {
       "id": "8df476df28c00521",
       "fuente": "jobicy",
@@ -118,7 +58,7 @@
       "banderas": [],
       "resumen": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
       "detectada": "2026-12-03T17:53:10Z",
-      "ultima_vez_vista": "2026-12-04T10:06:34Z"
+      "ultima_vez_vista": "2026-12-04T20:23:05Z"
     },
     "728cb6cb600d29dc": {
       "id": "728cb6cb600d29dc",
@@ -138,7 +78,7 @@
       "banderas": [],
       "resumen": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in emerging markets, accessing the dollar econo",
       "detectada": "2026-12-03T17:53:10Z",
-      "ultima_vez_vista": "2026-12-04T10:06:34Z"
+      "ultima_vez_vista": "2026-12-04T20:23:05Z"
     },
     "e19e61cdc65a61fc": {
       "id": "e19e61cdc65a61fc",
@@ -178,7 +118,7 @@
       "banderas": [],
       "resumen": "About us Ruby Labs is a leading tech company that creates and operates innovative consumer products. We offer a diverse range of opportunities across the health, education, and entertainment industries. Our innovative teams are driving the future of consumer-led products, and we're always looking for passionate individ",
       "detectada": "2026-12-04T10:06:34Z",
-      "ultima_vez_vista": "2026-12-04T10:06:34Z"
+      "ultima_vez_vista": "2026-12-04T20:23:05Z"
     },
     "3446e0f7197920a2": {
       "id": "3446e0f7197920a2",
@@ -198,8 +138,8 @@
       "banderas": [],
       "resumen": "Software Engineer, Data & Analytics Platform In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. We’re looking for a software engineer to join the team to build and scale our data and analytical pla",
       "detectada": "2026-12-04T10:06:34Z",
-      "ultima_vez_vista": "2026-12-04T10:06:34Z"
+      "ultima_vez_vista": "2026-12-04T20:23:05Z"
     }
   },
-  "actualizado": "2026-12-04T10:06:34Z"
+  "actualizado": "2026-12-04T20:23:05Z"
 }
