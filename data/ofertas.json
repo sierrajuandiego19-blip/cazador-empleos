@@ -58,7 +58,7 @@
       "banderas": [],
       "resumen": "CFRA is looking for a Data Scientist to join our equity research technology team in India. This role sits at the intersection of quantitative finance and data science, applying statistical modeling, machine learning, and financial domain expertise to build tools that power CFRA's independent equity research and investm",
       "detectada": "2026-12-07T21:27:37Z",
-      "ultima_vez_vista": "2026-12-10T02:29:37Z"
+      "ultima_vez_vista": "2026-12-10T19:16:42Z"
     },
     "b2dfc35d59377145": {
       "id": "b2dfc35d59377145",
@@ -138,8 +138,48 @@
       "banderas": [],
       "resumen": "Every mind is unique. Yet much of the world is still built for what’s considered \"normal,\" leaving too many people behind. At Everway, we change that by creating technology that helps everyone understand and be understood. By understanding and addressing the unique needs of each individual, we're creating a world where",
       "detectada": "2026-12-08T23:11:02Z",
-      "ultima_vez_vista": "2026-12-10T02:29:37Z"
+      "ultima_vez_vista": "2026-12-10T19:16:42Z"
+    },
+    "7e2795c1c72f7809": {
+      "id": "7e2795c1c72f7809",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "LLM Applied Data Scientist (RAG/ NLP)",
+      "empresa": "Binance",
+      "url": "https://jobicy.com/jobs/160069-llm-applied-data-scientist-rag-nlp",
+      "ubicacion": "Hong Kong,  Singapore",
+      "salario": null,
+      "fecha_publicada": "2026-12-10T03:11:57+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Hong Kong,  Singapore»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
+      "detectada": "2026-12-10T19:16:42Z",
+      "ultima_vez_vista": "2026-12-10T19:16:42Z"
+    },
+    "7793d0f545aa5e76": {
+      "id": "7793d0f545aa5e76",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Scientist, AI/ML",
+      "empresa": "Gremlin",
+      "url": "https://jobicy.com/jobs/152746-data-scientist-ai-ml",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-10T03:09:26+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Data Scientist, AI/ML Job Description: Today’s complex, fast-paced systems have become a minefield of reliability risks, any of which could cause an outage that costs millions and destroys customer confidence. That’s why high-availability teams use Gremlin to find and fix reliability risks before they become incidents.",
+      "detectada": "2026-12-10T19:16:42Z",
+      "ultima_vez_vista": "2026-12-10T19:16:42Z"
     }
   },
-  "actualizado": "2026-12-10T02:29:37Z"
+  "actualizado": "2026-12-10T19:16:42Z"
 }
