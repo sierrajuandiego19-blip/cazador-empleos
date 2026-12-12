@@ -2981,6 +2981,48 @@
       "detectada": "2026-12-04T10:06:34Z",
       "ultima_vez_vista": "2026-12-05T06:19:55Z",
       "archivada": "2026-12-08T10:00:12Z"
+    },
+    {
+      "id": "b2dfc35d59377145",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Scientist - Music Promotion",
+      "empresa": "Spotify",
+      "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-07T10:19:28+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "What You’ll Do Work closely with cross-functional teams of data scientists, researchers, product owners, engineers, designers, marketers, and others across the company to develop the next generation of promotion tools for artists. Identify the most impactful opportunities for product development based on user needs, an",
+      "detectada": "2026-12-07T21:27:37Z",
+      "ultima_vez_vista": "2026-12-08T23:11:02Z",
+      "archivada": "2026-12-12T05:14:37Z"
+    },
+    {
+      "id": "256e467756c34ee7",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Scientist - Music Mission",
+      "empresa": "Spotify",
+      "url": "https://jobicy.com/jobs/167838-data-scientist-music-mission-2",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-07T10:19:22+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "What You'll Do Own the analytical function for the Discovery Mode ML squad, driving evaluation and continuous improvement of the models that power measurement and campaign optimization Partner with ML engineers to develop evaluation frameworks and identify opportunities to improve model performance, reliability, and cu",
+      "detectada": "2026-12-07T21:27:37Z",
+      "ultima_vez_vista": "2026-12-08T23:11:02Z",
+      "archivada": "2026-12-12T05:14:37Z"
     }
   ]
 }
