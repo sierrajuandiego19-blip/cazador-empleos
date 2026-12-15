@@ -20,26 +20,6 @@
       "detectada": "2026-12-10T19:16:42Z",
       "ultima_vez_vista": "2026-12-12T23:43:41Z"
     },
-    "7793d0f545aa5e76": {
-      "id": "7793d0f545aa5e76",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Data Scientist, AI/ML",
-      "empresa": "Gremlin",
-      "url": "https://jobicy.com/jobs/152746-data-scientist-ai-ml",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-12-10T03:09:26+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "Data Scientist, AI/ML Job Description: Today’s complex, fast-paced systems have become a minefield of reliability risks, any of which could cause an outage that costs millions and destroys customer confidence. That’s why high-availability teams use Gremlin to find and fix reliability risks before they become incidents.",
-      "detectada": "2026-12-10T19:16:42Z",
-      "ultima_vez_vista": "2026-12-12T05:14:37Z"
-    },
     "bb5791b228acfa53": {
       "id": "bb5791b228acfa53",
       "fuente": "jobicy",
@@ -78,7 +58,7 @@
       "banderas": [],
       "resumen": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to building an inclusive community where all our ",
       "detectada": "2026-12-12T23:43:41Z",
-      "ultima_vez_vista": "2026-12-14T20:27:53Z"
+      "ultima_vez_vista": "2026-12-15T18:35:33Z"
     },
     "e235fdc0fbe94089": {
       "id": "e235fdc0fbe94089",
@@ -101,5 +81,5 @@
       "ultima_vez_vista": "2026-12-14T20:27:53Z"
     }
   },
-  "actualizado": "2026-12-14T20:27:53Z"
+  "actualizado": "2026-12-15T18:35:33Z"
 }
