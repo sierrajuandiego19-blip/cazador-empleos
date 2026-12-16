@@ -3149,6 +3149,27 @@
       "detectada": "2026-12-10T19:16:42Z",
       "ultima_vez_vista": "2026-12-12T05:14:37Z",
       "archivada": "2026-12-15T18:35:33Z"
+    },
+    {
+      "id": "7e2795c1c72f7809",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "LLM Applied Data Scientist (RAG/ NLP)",
+      "empresa": "Binance",
+      "url": "https://jobicy.com/jobs/160069-llm-applied-data-scientist-rag-nlp",
+      "ubicacion": "Hong Kong,  Singapore",
+      "salario": null,
+      "fecha_publicada": "2026-12-10T03:11:57+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Hong Kong,  Singapore»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
+      "detectada": "2026-12-10T19:16:42Z",
+      "ultima_vez_vista": "2026-12-12T23:43:41Z",
+      "archivada": "2026-12-16T09:07:30Z"
     }
   ]
 }
