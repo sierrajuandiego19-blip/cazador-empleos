@@ -1,21 +1,21 @@
 {
   "getonbrd": {
-    "ultima_consulta": "2026-12-18T04:10:35Z",
-    "obtenidas": 0,
-    "error": "403 Client Error: Forbidden for url: https://www.getonbrd.com/api/v0/categories/data-science-analytics/jobs?per_page=100&page=1"
+    "ultima_consulta": "2026-12-18T14:43:16Z",
+    "obtenidas": 35,
+    "error": null
   },
   "remotive": {
-    "ultima_consulta": "2026-12-18T04:10:35Z",
-    "obtenidas": 12,
+    "ultima_consulta": "2026-12-18T14:43:16Z",
+    "obtenidas": 13,
     "error": null
   },
   "remoteok": {
-    "ultima_consulta": "2026-12-18T04:10:35Z",
+    "ultima_consulta": "2026-12-18T14:43:16Z",
     "obtenidas": 100,
     "error": null
   },
   "jobicy": {
-    "ultima_consulta": "2026-12-18T04:10:35Z",
+    "ultima_consulta": "2026-12-18T14:43:16Z",
     "obtenidas": 50,
     "error": null
   }
