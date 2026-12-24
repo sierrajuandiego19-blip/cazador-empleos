@@ -3254,6 +3254,27 @@
       "detectada": "2026-12-16T09:07:30Z",
       "ultima_vez_vista": "2026-12-20T09:56:18Z",
       "archivada": "2026-12-23T11:12:22Z"
+    },
+    {
+      "id": "bac7374152dbe970",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Applied AI Data Scientist (Brazil)",
+      "empresa": "AE Studio",
+      "url": "https://jobicy.com/jobs/162673-applied-ai-data-scientist-brazil",
+      "ubicacion": "Brazil",
+      "salario": null,
+      "fecha_publicada": "2026-12-17T02:44:16+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Brazil»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "AE Studio builds products, platforms, and internal ventures that increase agency for all conscious beings. We combine world-class software engineering, AI expertise, and product design to ship ambitious projects that matter. ABOUT THE ROLE As a Data Scientist at AE Studio, you’ll work on a mix of client projects and in",
+      "detectada": "2026-12-17T14:53:50Z",
+      "ultima_vez_vista": "2026-12-21T04:15:51Z",
+      "archivada": "2026-12-24T05:44:12Z"
     }
   ]
 }
