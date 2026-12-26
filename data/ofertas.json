@@ -20,26 +20,6 @@
       "detectada": "2026-12-17T20:19:15Z",
       "ultima_vez_vista": "2026-12-24T15:27:34Z"
     },
-    "8f5089c35657b70d": {
-      "id": "8f5089c35657b70d",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Chemical Data Scientist",
-      "empresa": "Valdera",
-      "url": "https://jobicy.com/jobs/163333-chemical-data-scientist",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-12-20T02:49:09+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "About Valdera: At Valdera, we empower innovators to turn ideas into reality by transforming how manufacturers source materials. We make it effortless for companies to find the best materials and suppliers for their needs, enabling them to build high-quality products at scale and deliver them to millions of consumers wo",
-      "detectada": "2026-12-20T09:56:18Z",
-      "ultima_vez_vista": "2026-12-23T18:43:45Z"
-    },
     "1569dc97343a6614": {
       "id": "1569dc97343a6614",
       "fuente": "jobicy",
@@ -98,8 +78,48 @@
       "banderas": [],
       "resumen": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled ",
       "detectada": "2026-12-23T11:12:22Z",
-      "ultima_vez_vista": "2026-12-26T14:42:23Z"
+      "ultima_vez_vista": "2026-12-26T19:56:36Z"
+    },
+    "38d4a0e4c52a6a49": {
+      "id": "38d4a0e4c52a6a49",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Analytics Engineer",
+      "empresa": "Solace",
+      "url": "https://jobicy.com/jobs/171845-analytics-engineer-7",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-26T13:30:46+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions",
+      "detectada": "2026-12-26T19:56:36Z",
+      "ultima_vez_vista": "2026-12-26T19:56:36Z"
+    },
+    "e348935c481c1b7f": {
+      "id": "e348935c481c1b7f",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Machine Learning Engineer",
+      "empresa": "Reddit",
+      "url": "https://jobicy.com/jobs/171841-machine-learning-engineer-11",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-26T13:30:38+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
+      "detectada": "2026-12-26T19:56:36Z",
+      "ultima_vez_vista": "2026-12-26T19:56:36Z"
     }
   },
-  "actualizado": "2026-12-26T14:42:23Z"
+  "actualizado": "2026-12-26T19:56:36Z"
 }
