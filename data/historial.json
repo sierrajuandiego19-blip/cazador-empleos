@@ -3338,6 +3338,27 @@
       "detectada": "2026-12-20T09:56:18Z",
       "ultima_vez_vista": "2026-12-23T18:43:45Z",
       "archivada": "2026-12-26T19:56:36Z"
+    },
+    {
+      "id": "46870e3001e194b1",
+      "fuente": "getonbrd",
+      "fuente_nombre": "Get on Board",
+      "titulo": "Ingeniero Analítica y BI U3",
+      "empresa": "11871",
+      "url": "https://www.getonbrd.com/jobs/ingeniero-analitica-y-bi-u3-agrosuper-rancagua",
+      "ubicacion": "Remoto",
+      "salario": null,
+      "fecha_publicada": "2026-12-17T18:05:26Z",
+      "seniority": "Junior",
+      "idioma": "es",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": null,
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Título profesional de Ingeniería Civil Industrial, Ingeniería Civil Informática, Ingeniería Civil Matemática, Estadística o carrera afín. Experiencia mínima de 1 año en análisis de datos. Experiencia en desarrollo de tableros Power BI y herramientas ETL. Manejo avanzado de Excel, Synapse SQL y Power BI. Conocimientos d",
+      "detectada": "2026-12-17T20:19:15Z",
+      "ultima_vez_vista": "2026-12-24T15:27:34Z",
+      "archivada": "2026-12-27T20:24:31Z"
     }
   ]
 }
