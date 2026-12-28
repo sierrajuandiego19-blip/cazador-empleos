@@ -3359,6 +3359,27 @@
       "detectada": "2026-12-17T20:19:15Z",
       "ultima_vez_vista": "2026-12-24T15:27:34Z",
       "archivada": "2026-12-27T20:24:31Z"
+    },
+    {
+      "id": "1569dc97343a6614",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Analytics Engineer",
+      "empresa": "Reddit",
+      "url": "https://jobicy.com/jobs/156010-analytics-engineer-5",
+      "ubicacion": "USA",
+      "salario": null,
+      "fecha_publicada": "2026-12-21T01:08:43+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": false,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
+      "detectada": "2026-12-21T04:15:51Z",
+      "ultima_vez_vista": "2026-12-24T21:03:01Z",
+      "archivada": "2026-12-28T04:59:44Z"
     }
   ]
 }

@@ -1,25 +1,5 @@
 {
   "ofertas": {
-    "1569dc97343a6614": {
-      "id": "1569dc97343a6614",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Analytics Engineer",
-      "empresa": "Reddit",
-      "url": "https://jobicy.com/jobs/156010-analytics-engineer-5",
-      "ubicacion": "USA",
-      "salario": null,
-      "fecha_publicada": "2026-12-21T01:08:43+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «USA»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
-      "detectada": "2026-12-21T04:15:51Z",
-      "ultima_vez_vista": "2026-12-24T21:03:01Z"
-    },
     "81e87503209543d8": {
       "id": "81e87503209543d8",
       "fuente": "jobicy",
@@ -78,7 +58,7 @@
       "banderas": [],
       "resumen": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-27T20:24:31Z"
+      "ultima_vez_vista": "2026-12-28T04:59:44Z"
     },
     "e348935c481c1b7f": {
       "id": "e348935c481c1b7f",
@@ -98,8 +78,8 @@
       "banderas": [],
       "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-27T20:24:31Z"
+      "ultima_vez_vista": "2026-12-28T04:59:44Z"
     }
   },
-  "actualizado": "2026-12-27T20:24:31Z"
+  "actualizado": "2026-12-28T04:59:44Z"
 }
