@@ -1,16 +1,16 @@
 {
-  "actualizado": "2026-12-22T01:58:25Z",
+  "actualizado": "2026-12-28T18:38:28Z",
   "ofertas": [
     {
-      "id": "1d9fdc382cc5c9b4",
+      "id": "39d8bd912a6d82f7",
       "fuente": "jobicy",
       "fuente_nombre": "Jobicy",
-      "titulo": "Data Science Extern",
-      "empresa": "BetterHelp",
-      "url": "https://jobicy.com/jobs/162943-data-science-extern",
+      "titulo": "Machine Learning Engineer L2",
+      "empresa": "Twilio",
+      "url": "https://jobicy.com/jobs/172490-machine-learning-engineer-l2",
       "ubicacion": "USA",
       "salario": null,
-      "fecha_publicada": "2026-12-18T02:30:16+00:00Z",
+      "fecha_publicada": "2026-12-28T13:21:44+00:00Z",
       "seniority": "No especificado",
       "idioma": "en",
       "aviso_ingles_hablado": false,
@@ -19,7 +19,7 @@
       "banderas": [
         "Métodos de pago típicos de estafa"
       ],
-      "resumen": "Who are we and why should you join us? BetterHelp is on a mission to remove the traditional barriers to therapy and make mental health care more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy across the globe. Our network of ov"
+      "resumen": "Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work, and strong culture of "
     }
   ]
 }
