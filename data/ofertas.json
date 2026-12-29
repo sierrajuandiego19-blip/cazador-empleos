@@ -1,25 +1,5 @@
 {
   "ofertas": {
-    "81e87503209543d8": {
-      "id": "81e87503209543d8",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Binance Accelerator Program - Research Data Analyst",
-      "empresa": "Binance",
-      "url": "https://jobicy.com/jobs/170387-binance-accelerator-program-research-data-analyst",
-      "ubicacion": "Hong Kong,  Malaysia,  Singapore",
-      "salario": null,
-      "fecha_publicada": "2026-12-22T07:23:16+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Hong Kong,  Malaysia,  Singapore»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio ",
-      "detectada": "2026-12-22T11:01:13Z",
-      "ultima_vez_vista": "2026-12-26T04:49:16Z"
-    },
     "740da48b9f71d773": {
       "id": "740da48b9f71d773",
       "fuente": "jobicy",
@@ -58,7 +38,7 @@
       "banderas": [],
       "resumen": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-29T02:46:17Z"
+      "ultima_vez_vista": "2026-12-29T12:01:18Z"
     },
     "e348935c481c1b7f": {
       "id": "e348935c481c1b7f",
@@ -78,8 +58,48 @@
       "banderas": [],
       "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-29T02:46:17Z"
+      "ultima_vez_vista": "2026-12-29T12:01:18Z"
+    },
+    "b43dff82e634cf95": {
+      "id": "b43dff82e634cf95",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Engineer, AI & Analytics (Remote - Contractor)",
+      "empresa": "Masabi",
+      "url": "https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2",
+      "ubicacion": "Poland",
+      "salario": null,
+      "fecha_publicada": "2026-12-29T05:18:01+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": true,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Poland»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
+      "detectada": "2026-12-29T12:01:18Z",
+      "ultima_vez_vista": "2026-12-29T12:01:18Z"
+    },
+    "980a550126d24e48": {
+      "id": "980a550126d24e48",
+      "fuente": "jobicy",
+      "fuente_nombre": "Jobicy",
+      "titulo": "Data Engineer, AI & Analytics (FTC)",
+      "empresa": "Masabi",
+      "url": "https://jobicy.com/jobs/172995-data-engineer-ai-analytics-ftc-2",
+      "ubicacion": "UK",
+      "salario": null,
+      "fecha_publicada": "2026-12-29T05:17:34+00:00Z",
+      "seniority": "No especificado",
+      "idioma": "en",
+      "aviso_ingles_hablado": true,
+      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «UK»",
+      "confianza": 100,
+      "banderas": [],
+      "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
+      "detectada": "2026-12-29T12:01:18Z",
+      "ultima_vez_vista": "2026-12-29T12:01:18Z"
     }
   },
-  "actualizado": "2026-12-29T02:46:17Z"
+  "actualizado": "2026-12-29T12:01:18Z"
 }
