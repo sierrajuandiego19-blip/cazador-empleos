@@ -1,25 +1,5 @@
 {
   "ofertas": {
-    "740da48b9f71d773": {
-      "id": "740da48b9f71d773",
-      "fuente": "jobicy",
-      "fuente_nombre": "Jobicy",
-      "titulo": "Data Analytics & Revenue Reporting Specialist",
-      "empresa": "LevelUp",
-      "url": "https://jobicy.com/jobs/170710-data-analytics-revenue-reporting-specialist-2",
-      "ubicacion": "Philippines",
-      "salario": null,
-      "fecha_publicada": "2026-12-23T03:03:52+00:00Z",
-      "seniority": "No especificado",
-      "idioma": "en",
-      "aviso_ingles_hablado": false,
-      "aviso_geografico": "Confirma elegibilidad geográfica: la fuente indica «Philippines»",
-      "confianza": 100,
-      "banderas": [],
-      "resumen": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled ",
-      "detectada": "2026-12-23T11:12:22Z",
-      "ultima_vez_vista": "2026-12-27T04:36:59Z"
-    },
     "38d4a0e4c52a6a49": {
       "id": "38d4a0e4c52a6a49",
       "fuente": "jobicy",
@@ -38,7 +18,7 @@
       "banderas": [],
       "resumen": "About Solace Healthcare in the U.S. is fundamentally broken. The system is so complex that 88% of U.S. adults do not have the health literacy necessary to navigate it without help. Solace cuts through the red tape of healthcare by pairing patients with expert advocates and giving them the tools to make better decisions",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-29T22:00:58Z"
+      "ultima_vez_vista": "2026-12-30T05:11:44Z"
     },
     "e348935c481c1b7f": {
       "id": "e348935c481c1b7f",
@@ -58,7 +38,7 @@
       "banderas": [],
       "resumen": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily a",
       "detectada": "2026-12-26T19:56:36Z",
-      "ultima_vez_vista": "2026-12-29T22:00:58Z"
+      "ultima_vez_vista": "2026-12-30T05:11:44Z"
     },
     "b43dff82e634cf95": {
       "id": "b43dff82e634cf95",
@@ -78,7 +58,7 @@
       "banderas": [],
       "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
       "detectada": "2026-12-29T12:01:18Z",
-      "ultima_vez_vista": "2026-12-29T22:00:58Z"
+      "ultima_vez_vista": "2026-12-30T05:11:44Z"
     },
     "980a550126d24e48": {
       "id": "980a550126d24e48",
@@ -98,8 +78,8 @@
       "banderas": [],
       "resumen": "About Us_// At Masabi, we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket machine, or even by tapping their bank card",
       "detectada": "2026-12-29T12:01:18Z",
-      "ultima_vez_vista": "2026-12-29T22:00:58Z"
+      "ultima_vez_vista": "2026-12-30T05:11:44Z"
     }
   },
-  "actualizado": "2026-12-29T22:00:58Z"
+  "actualizado": "2026-12-30T05:11:44Z"
 }
